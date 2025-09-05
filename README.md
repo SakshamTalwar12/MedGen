@@ -1,6 +1,6 @@
 # MedGen - Medical AI Chatbot Platform
 
-A comprehensive full-stack medical AI chatbot platform that helps patients understand complex medical summaries and provides educational resources. The platform features user authentication, an intelligent chatbot powered by LLaMA models, and a knowledge hub with medical articles.
+A comprehensive full-stack medical AI fine tunned chatbot platform that helps patients understand complex medical summaries and provides educational resources. The platform features user authentication, an intelligent chatbot powered by LLaMA models, and a knowledge hub with medical articles.
 
 ## 🏗️ Architecture
 
