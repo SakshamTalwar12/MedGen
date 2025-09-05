@@ -26,7 +26,7 @@ MedGen is built with a modern three-tier architecture:
 - In-chat authentication prompts
 
 ### AI Features
-- **Model Support**: LLaMA-2-7B-Chat and TinyLlama fallback
+- **Model Support**: LLaMA-2-7B-Chat and TinyLlama fallback (Model can be changed to the one which is to be fine-tuned on the dataset and input by the user
 - **SFT Fine-Tuning**: Supervised Fine-Tuning capability for custom medical data
 - **Custom Training**: Model can be fine-tuned on provided medical datasets
 - **Smart Fallbacks**: Automatic model switching for compatibility
