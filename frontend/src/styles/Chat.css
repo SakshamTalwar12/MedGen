@@ -1,0 +1,102 @@
+.chat-page {
+  padding: 2rem 0;
+  background: #ffffff; /* Light mode background */
+  min-height: calc(100vh - 160px);
+}
+
+.chat-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1rem;
+}
+
+.chat-intro {
+  text-align: center;
+  margin-bottom: 2rem;
+  background: #ffffff; /* White card */
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.chat-intro h1 {
+  color: #111111; /* Dark text */
+  margin-bottom: 1rem;
+  font-size: 2rem;
+}
+
+.chat-intro p {
+  color: #444444; /* Medium text */
+  font-size: 1.1rem;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.tips {
+  background: #f2f2f2; /* Light gray tips background */
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: left;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.tips strong {
+  color: #000000; /* Black title */
+  display: block;
+  margin-bottom: 0.5rem;
+}
+
+.tips ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.tips li {
+  margin-bottom: 0.5rem;
+  color: #333333; /* Dark gray */
+}
+
+/* Dark mode */
+.dark-mode .chat-page {
+  background: #000000; /* Pure black background */
+}
+
+.dark-mode .chat-intro {
+  background: #111111; /* Dark card */
+  box-shadow: 0 2px 8px rgba(255, 255, 255, 0.05);
+}
+
+.dark-mode .chat-intro h1 {
+  color: #ffffff; /* White text */
+}
+
+.dark-mode .chat-intro p {
+  color: #dddddd; /* Light gray text */
+}
+
+.dark-mode .tips {
+  background: #1a1a1a; /* Dark gray tips background */
+}
+
+.dark-mode .tips strong {
+  color: #ffffff;
+}
+
+.dark-mode .tips li {
+  color: #cccccc; /* Soft gray text */
+}
+
+@media (max-width: 768px) {
+  .chat-intro {
+    padding: 1.5rem;
+  }
+
+  .chat-intro h1 {
+    font-size: 1.5rem;
+  }
+
+  .chat-intro p {
+    font-size: 1rem;
+  }
+}
