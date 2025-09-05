@@ -229,7 +229,7 @@ Open your browser and navigate to: **http://localhost:3000**
 
 The application supports multiple AI models with automatic fallback:
 
-1. **Primary Model**: `meta-llama/Llama-2-7b-chat-hf`
+1. **Primary Model**: `meta-llama/Llama-2-7b-chat-hf` or `aboonaji/llama2finetune-v2`
 2. **Fallback Model**: `TinyLlama/TinyLlama-1.1B-Chat-v1.0`
 
 ### Fine-Tuning & Training
